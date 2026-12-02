@@ -1,2 +1,9 @@
-# SAEA-BootCamp
-Git and GitHub hands-on practice for the SAEA Bootcamp.
+## Lecture Practice 
+
+This Repository contains hands-on practice fir Git && GitHub
+Topic covered:
+-Git branching
+- .gitignore
+- Commit and Push
+- PullRequests
+- Merging branches
